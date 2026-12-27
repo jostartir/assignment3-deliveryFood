@@ -1,0 +1,41 @@
+{
+  "_id": {
+    "$oid": "6750a0000000000000000002"
+  },
+  "name": "Dastarkhan House",
+  "cuisines": [
+    "kazakh",
+    "uzbek"
+  ],
+  "isActive": true,
+  "deliveryFee": 600,
+  "address": {
+    "street": "Kabanbay Batyr Ave",
+    "building": "12"
+  },
+  "menu": [
+    {
+      "itemId": {
+        "$oid": "6750a0000000000000000006"
+      },
+      "name": "Beshbarmak",
+      "category": "main",
+      "price": 3200,
+      "isAvailable": true
+    },
+    {
+      "itemId": {
+        "$oid": "6750a0000000000000000007"
+      },
+      "name": "Baursak, 6 pcs",
+      "category": "side",
+      "price": 700,
+      "isAvailable": true
+    }
+  ],
+  "rating": {
+    "sum": 1071,
+    "count": 233,
+    "avg": 4.6
+  }
+}

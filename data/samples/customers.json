@@ -1,0 +1,15 @@
+{
+  "_id": {
+    "$oid": "6750a0000000000000000001"
+  },
+  "name": "Aigerim Seitkali",
+  "phone": "+77010000001",
+  "addresses": [
+    {
+      "label": "home",
+      "street": "Mangilik El Ave",
+      "building": "55",
+      "apartment": "42"
+    }
+  ]
+}

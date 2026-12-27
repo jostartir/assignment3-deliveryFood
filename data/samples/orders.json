@@ -1,0 +1,80 @@
+{
+  "_id": {
+    "$oid": "6750a0000000000000000004"
+  },
+  "customer": {
+    "_id": {
+      "$oid": "6750a0000000000000000001"
+    },
+    "name": "Aigerim Seitkali",
+    "phone": "+77010000001"
+  },
+  "restaurant": {
+    "_id": {
+      "$oid": "6750a0000000000000000002"
+    },
+    "name": "Dastarkhan House"
+  },
+  "courier": {
+    "_id": {
+      "$oid": "6750a0000000000000000003"
+    },
+    "name": "Daniyar Akhmetov",
+    "phone": "+77010000002"
+  },
+  "deliveryAddress": {
+    "street": "Mangilik El Ave",
+    "building": "55",
+    "apartment": "42"
+  },
+  "items": [
+    {
+      "itemId": {
+        "$oid": "6750a0000000000000000006"
+      },
+      "name": "Beshbarmak",
+      "price": 3200,
+      "qty": 2
+    },
+    {
+      "itemId": {
+        "$oid": "6750a0000000000000000007"
+      },
+      "name": "Baursak, 6 pcs",
+      "price": 700,
+      "qty": 1
+    }
+  ],
+  "deliveryFee": 600,
+  "total": 7700,
+  "status": "picked_up",
+  "statusHistory": [
+    {
+      "status": "placed",
+      "at": {
+        "$date": "2026-12-20T13:02:00Z"
+      }
+    },
+    {
+      "status": "accepted",
+      "at": {
+        "$date": "2026-12-20T13:04:00Z"
+      }
+    },
+    {
+      "status": "preparing",
+      "at": {
+        "$date": "2026-12-20T13:06:00Z"
+      }
+    },
+    {
+      "status": "picked_up",
+      "at": {
+        "$date": "2026-12-20T13:28:00Z"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2026-12-20T13:02:00Z"
+  }
+}

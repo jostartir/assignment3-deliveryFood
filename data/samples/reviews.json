@@ -1,0 +1,19 @@
+{
+  "_id": {
+    "$oid": "6750a0000000000000000005"
+  },
+  "orderId": {
+    "$oid": "6750a0000000000000000004"
+  },
+  "customerId": {
+    "$oid": "6750a0000000000000000001"
+  },
+  "restaurantId": {
+    "$oid": "6750a0000000000000000002"
+  },
+  "rating": 5,
+  "comment": "Hot, on time, generous portion.",
+  "createdAt": {
+    "$date": "2026-12-20T14:10:00Z"
+  }
+}

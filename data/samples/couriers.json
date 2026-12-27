@@ -1,0 +1,16 @@
+{
+  "_id": {
+    "$oid": "6750a0000000000000000003"
+  },
+  "name": "Daniyar Akhmetov",
+  "phone": "+77010000002",
+  "vehicle": "bicycle",
+  "status": "busy",
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      71.4304,
+      51.1282
+    ]
+  }
+}
